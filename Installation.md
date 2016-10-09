@@ -10,7 +10,9 @@ This installation method is explained as follows:
 
 1. Open StarUML.
 2. Click **Tools** -> **Extension Manager...**. The Extension Manager window will appear.
-3. Install the Ruby extension by clicking **Install** button.
+3. Select **Registry** button.
+4. Type `ruby` on search box. Ruby extension will appear.
+5. Press **Install** button of the Ruby extension.
 
 I **highly recommend** this installation method because it's going to install the stable version of the extension. Beside that, the installed extension is from StarUML extension repository. It means the extension is officially registered.
 
@@ -22,7 +24,7 @@ Follow these steps below:
 1. Click **Tools** -> **Extension Manager...**. The Extension Manager window will appear as a pop window.
 2. Select **Install From URL...** button in the bottom left corner of the pop window.
 3. Enter the following URL `https://github.com/meisyal/staruml-ruby`.
-4. Restart StarUML.
+4. Press **Install** button.
 
 ### Manual
 
