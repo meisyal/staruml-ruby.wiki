@@ -32,4 +32,4 @@ class Book
 end
 ```
 
-Side note, the generated code above uses default configuration of the extension.
+The generated code uses default configuration of the extension. By default, the generated code of empty classes generates constructor and a to string instance methods.
