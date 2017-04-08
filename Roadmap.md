@@ -5,6 +5,7 @@ This is the roadmap of staruml-ruby:
 - [x] Class association.
 - [ ] Remove long accessor methods.
 - [ ] Fix class attribute rules.
+- [ ] Handle interface.
 - [ ] Fix Wiki.
 - [ ] Reverse engineering.
 
