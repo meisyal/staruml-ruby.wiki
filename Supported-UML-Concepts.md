@@ -9,9 +9,9 @@ Class diagram has some UML terms. Those UML terms are mapped into Ruby terms. Th
 | Empty class | [Empty class](https://github.com/meisyal/staruml-ruby/wiki/Example:-Empty-Class) |
 | Class attributes | [Instance variables](https://github.com/meisyal/staruml-ruby/wiki/Example:-Class-Attributes) |
 | Class methods | [Instance Methods](https://github.com/meisyal/staruml-ruby/wiki/Example:-Class-Methods) |
-| Generalization | Inheritance |
-| Association class | Association class |
-| Packages | Module |
+| Generalization | [Inheritance](https://github.com/meisyal/staruml-ruby/wiki/Example:-Generalization) |
+| Association class | [Association class](https://github.com/meisyal/staruml-ruby/wiki/Example:-Association-Class) |
+| Packages | [Module](https://github.com/meisyal/staruml-ruby/wiki/Example:-Packages) |
 
 To see how generated code looks like, click one of the Ruby term items.
 
