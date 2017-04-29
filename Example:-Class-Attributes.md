@@ -17,21 +17,7 @@ class Author
   end
 
   private
-    def name
-      @name
-    end
-
-    def name=(value)
-      @name = value
-    end
-
-    def email
-      @email
-    end
-
-    def email=(value)
-      @email = value
-    end
+    attr_accessor :name, :email
 
   def to_s
     "Your string representation of the object will be written here."
@@ -51,29 +37,7 @@ class Book
   end
 
   private
-    def name
-      @name
-    end
-
-    def name=(value)
-      @name = value
-    end
-
-    def price
-      @price
-    end
-
-    def price=(value)
-      @price = value
-    end
-
-    def qty
-      @qty
-    end
-
-    def qty=(value)
-      @qty = value
-    end
+    attr_accessor :name, :price, :qty
 
   def to_s
     "Your string representation of the object will be written here."
