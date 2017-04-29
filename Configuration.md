@@ -13,9 +13,6 @@ The latest version of this extension handles configuration below:
 * **The initialized method**
 
   Generate initialize method (`def initialize`). The default value is **ON**.
-* **Attribute accessor**
-
-  Use shortcut of attribute accessors (writer and reader). The default value is **OFF**.
 * **The to_s method**
 
   Generate `to_s` method that returns a string representation of the object. The default value is **ON**.
