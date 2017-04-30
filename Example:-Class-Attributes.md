@@ -45,4 +45,4 @@ class Book
 end
 ```
 
-The extension generates setter and getter methods for attributes, constructor, and a to string instance method, by default. Setter and getter methods are grouped by theirs visibility.
+The extension generates attribute accessors, constructor, and a to string instance method, by default. Attribute accessors are grouped by theirs visibility. Class attributes follow the rules on [this page](https://github.com/meisyal/staruml-ruby/wiki/Class-Attribute-Rules).
