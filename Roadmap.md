@@ -3,8 +3,8 @@ This is the roadmap of staruml-ruby:
 - [x] Add class constant.
 - [x] Add `attr_reader`.
 - [x] Class association.
-- [ ] Remove long accessor methods.
-- [ ] Fix class attribute rules.
+- [x] Remove long accessor methods.
+- [x] Fix class attribute rules.
 - [ ] Handle interface.
 - [ ] Fix Wiki.
 - [ ] Reverse engineering.
