@@ -13,6 +13,7 @@ Class diagram has some UML terms. Those UML terms are mapped into Ruby terms. Th
 | Association class | [Association class](https://github.com/meisyal/staruml-ruby/wiki/Example:-Association-Class) |
 | Packages | [Module](https://github.com/meisyal/staruml-ruby/wiki/Example:-Packages) |
 | Interface | [Module](https://github.com/meisyal/staruml-ruby/wiki/Example:-Interface) |
+| Constant | [Constant](https://github.com/meisyal/staruml-ruby/wiki/Example:-Class-Constant) |
 
 To see how generated code looks like, click one of the Ruby term items.
 
