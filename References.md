@@ -1,1 +1,1 @@
-TODO.
+Examples of class diagram are taken from [yet another insignificant... programming notes - Java Programming Part 1](https://www.ntu.edu.sg/home/ehchua/programming/).
