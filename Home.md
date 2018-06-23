@@ -2,7 +2,7 @@ Welcome to the staruml-ruby wiki!
 
 ### Intro
 
-staruml-ruby is a Ruby extension for [StarUML](http://staruml.io) 2. This extension helps you to generate Ruby code from a UML class diagram.
+staruml-ruby is a Ruby extension for [StarUML](http://staruml.io). This extension helps you to generate Ruby code from a UML class diagram.
 
 To start exploring this wiki, you can access pages through the right sidebar of this page.
 
