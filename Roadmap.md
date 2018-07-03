@@ -6,7 +6,7 @@ This is the roadmap of staruml-ruby:
 - [x] Remove long accessor methods.
 - [x] Fix class attribute rules.
 - [x] Handle interface.
-- [ ] Compatibility with StarUML 3
+- [x] Compatibility with StarUML 3
 - [ ] Write test cases.
 - [ ] Fix Wiki.
 - [ ] Reverse engineering.
