@@ -1,8 +1,8 @@
-Before you can use Ruby extension for StarUML 2, you already have StarUML 2 installed on your computer. StarUML 2 can be downloaded from [this page](http://staruml.io/download).
+Before you can use Ruby extension for StarUML, you already have StarUML installed on your computer. StarUML can be downloaded from [this page](http://staruml.io/download).
 
 ## Install Ruby extension
 
-There are several ways to get this extension for StarUML 2; through StarUML extension repository, from URL or manual. Note that internet connection is needed to perform the installation.
+There are several ways to get this extension for StarUML; through StarUML extension repository, from URL or manual. Note that internet connection is needed to perform the installation.
 
 ### StarUML extension repository
 
@@ -38,6 +38,6 @@ If you prefer to install the extension manually, follow these steps below:
 
 ## Verify installation
 
-To verify the Ruby extension is installed on StarUML 2, open the StarUML extension manager again (**Tools** -> **Extension Manager...**) and then click **Installed** tab. The installed extension will be displayed as a list. If the Ruby extension appears on that list, it means this extension is successfully installed.
+To verify the Ruby extension is installed on StarUML, open the StarUML extension manager again (**Tools** -> **Extension Manager...**) and then click **Installed** tab. The installed extension will be displayed as a list. If the Ruby extension appears on that list, it means this extension is successfully installed.
 
 That's it!
