@@ -17,4 +17,4 @@ Class diagram has some UML terms. Those UML terms are mapped into Ruby terms. Th
 
 To see how generated code looks like, click one of the Ruby term items.
 
-Note that code comment can be only generated through StarUML documentation. Using note that associated with class element doesn't support. Please, check this page for details.
+Note that code comment can be only generated through StarUML documentation. Using note that associated with class element doesn't support. Please, check [this](https://github.com/meisyal/staruml-ruby/wiki/Code-Comment) page for details.
