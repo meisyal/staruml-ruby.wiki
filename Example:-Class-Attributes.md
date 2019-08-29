@@ -46,3 +46,5 @@ end
 ```
 
 The extension generates attribute accessors, constructor, and a to string instance method, by default. Attribute accessors are grouped by theirs visibility. Class attributes follow the rules on [this page](https://github.com/meisyal/staruml-ruby/wiki/Class-Attribute-Rules).
+
+This extension also supports generating default value of class attributes. You can check the details [here](https://github.com/meisyal/staruml-ruby/wiki/Default-Value-of-Class-Attributes).
