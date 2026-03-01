@@ -5,7 +5,7 @@ You can add code documentation to your class elements. Code documentation is lik
 
 For example, this picture below shows a class, `Author`, with class element selected.
 
-![Code Comment](http://res.cloudinary.com/daokp8cnd/image/upload/v1489208174/staruml-ruby/code-comment.png)
+![Code Comment](https://github.com/meisyal/staruml-ruby/blob/master/assets/code-comment.png)
 
 If you generate Ruby code with this extension, the generated code is shown as follows:
 
