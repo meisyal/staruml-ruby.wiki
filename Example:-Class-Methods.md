@@ -2,7 +2,7 @@ A class has also some methods. A method of a class has responsibility for proces
 
 For example, this picture below shows methods of `Circle` class.
 
-![Class Methods](https://res.cloudinary.com/daokp8cnd/image/upload/v1476926857/staruml-ruby/class-methods.png)
+![Class Methods](https://github.com/meisyal/staruml-ruby/blob/master/assets/class-methods.png)
 
 If you generate Ruby code with this extension, this extension will create a `.rb` file as well. The generated code of class methods is shown as follows:
 
