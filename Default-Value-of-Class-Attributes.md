@@ -1,6 +1,6 @@
 Let's say, a class attribute has a default value as presented on the picture below.
 
-![Default value of class attributes](https://res.cloudinary.com/daokp8cnd/image/upload/v1567069010/staruml-ruby/default-value-attributes.png)
+![Default value of class attributes](https://github.com/meisyal/staruml-ruby/blob/master/assets/default-value-attributes.png)
 
 An attribute `name` has a default value of "John". You can set the default value on the properties pane of StarUML. The pane will appear on right side when you click an attribute of class.
 
