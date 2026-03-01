@@ -1,6 +1,6 @@
 Generalization is mapped into inheritance. The classes in the lower hierarchy inherit all attributes and method from the higher hierarchy. This class is called as a subclass. The class in the higher hierarchy is called a superclass. For example,
 
-![Generalization](https://res.cloudinary.com/daokp8cnd/image/upload/v1477023950/staruml-ruby/generalization.png)
+![Generalization](https://github.com/meisyal/staruml-ruby/blob/master/assets/generalization.png)
 
 This extension will generate Ruby code of the class diagram above. Two separated files are shown as follow:
 
