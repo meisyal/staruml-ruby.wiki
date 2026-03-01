@@ -2,7 +2,7 @@ A class has some attributes. An attribute of a class means data members of an ob
 
 For example, this picture below shows attributes of `Author` and `Book` classes.
 
-![Class Attributes](https://res.cloudinary.com/daokp8cnd/image/upload/v1476926138/staruml-ruby/class-attributes.png)
+![Class Attributes](https://github.com/meisyal/staruml-ruby/blob/master/assets/class-attributes.png)
 
 If you generate Ruby code with this extension, this extension will create two separated .rb files as well. The generated code of class attributes is shown as follows:
 
