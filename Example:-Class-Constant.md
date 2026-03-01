@@ -1,6 +1,6 @@
 A class constant is a variable that can only be assigned once and its value can not be modified once assigned. As mentioned on [Class Attribute Rules](https://github.com/meisyal/staruml-ruby/wiki/Class-Attribute-Rules), a constant is generated if an attribute is set to readonly and static. For instance, this `Circle` class below contains an attribute `PI`.
 
-![Class Constant](http://res.cloudinary.com/daokp8cnd/image/upload/v1500188260/staruml-ruby/class-constant.png)
+![Class Constant](https://github.com/meisyal/staruml-ruby/blob/master/assets/class-constant.png)
 
 If you generate `Circle` class above, this extension will generate:
 
