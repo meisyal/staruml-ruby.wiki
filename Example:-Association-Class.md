@@ -1,6 +1,6 @@
 A class can have a relationship with another class. One of relationship between classes is association. For example, there are two classes associated each other, `Class1` and `Class2`.
 
-![Association Class](http://res.cloudinary.com/daokp8cnd/image/upload/v1489220060/staruml-ruby/class-association.png)
+![Association Class](https://github.com/meisyal/staruml-ruby/blob/master/assets/class-association.png)
 
 If you generate Ruby code using this extension, there will be two separated `.rb` files:
 
@@ -42,7 +42,7 @@ end
 
 Another example is two classes associated each other (same with previous example), but a class in a package. Let's say, `Util` package.
 
-![Association Class with Package](http://res.cloudinary.com/daokp8cnd/image/upload/v1500190491/staruml-ruby/class-association-in-package.png)
+![Association Class with Package](https://github.com/meisyal/staruml-ruby/blob/master/assets/class-association-in-package.png)
 
 The extensions will generate two separated `.rb` files as well, but one file is in a folder. That folder refers to a class that belongs to `Util` package.
 
